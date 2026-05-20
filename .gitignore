@@ -1,0 +1,7 @@
+node_modules/
+repo/backend/node_modules/
+repo/frontend/node_modules/
+dist/
+build/
+.venv/
+__pycache__/
